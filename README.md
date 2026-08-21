@@ -4,7 +4,7 @@ A browser take on the 1979 Atari *Asteroids*, written in vanilla JavaScript on a
 
 Built for the **Multimedia** course, Informatică Economică, ASE Bucharest.
 
-<img width="400" height="243" alt="Gameplay recording" src="PASTE_YOUR_EXISTING_ASSET_URL_HERE">
+<img width="400" height="253" alt="Screen Recording 2026-08-21 at 02 31 56-1" src="https://github.com/user-attachments/assets/19bb2ff4-c962-494b-8c98-571a7b4a2724" />
 
 ## Running it
 
